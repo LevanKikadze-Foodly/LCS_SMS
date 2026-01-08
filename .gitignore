@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Environments
+.env
+.venv
+
+# Packages
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Editors
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data
+*.csv
+logs/
+
+# Mac
+.DS_Store
